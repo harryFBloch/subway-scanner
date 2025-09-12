@@ -15,7 +15,7 @@
     "react-router": "^5.0.0",
     "react-router-dom": "^5.0.0",
     "react-scripts": "3.0.1",
-    "tesseract.js": "^2.0.0-alpha.8",
+    "tesseract.js": "^2.1.5",
     "typescript": "3.4.5"
   },
   "scripts": {
